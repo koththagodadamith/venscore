@@ -1,0 +1,80 @@
+# Environment and sensitive files
+.env
+.env.*
+!.env.example
+/auth.json
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Generated dependencies
+/vendor
+/node_modules
+
+# Generated frontend assets (built by Dockerfile during Render deploy)
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+
+# Local databases, backups, and dumps
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/*.sqlite-shm
+/database/*.sqlite-wal
+*.sql
+*.sql.gz
+*.dump
+*.bak
+
+# Private uploads, logs, sessions, and runtime caches
+/storage/*.key
+/storage/pail
+/storage/app/private/*
+!/storage/app/private/.gitignore
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitignore
+/storage/framework/cache/locks/*
+!/storage/framework/cache/locks/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Development, IDE, and test artifacts
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+.phpactor.json
+.phpunit.result.cache
+/coverage
+/.coverage
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.orig
+.DS_Store
+Thumbs.db
+
+# Local AI stubs, stray files, and confidential/visual reference materials
+/AGENTS.md
+/CLAUDE.md
+/references/
+/venscore
